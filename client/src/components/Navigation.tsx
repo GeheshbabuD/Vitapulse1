@@ -1,3 +1,4 @@
+import React from 'react'
 import { Link, useLocation } from 'wouter'
 import { Home, Bell, Settings, User, Activity } from 'lucide-react'
 

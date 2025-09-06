@@ -1,3 +1,4 @@
+import React from 'react'
 import { LineChart, Line, XAxis, YAxis, ResponsiveContainer, ReferenceLine } from 'recharts'
 
 interface HeartRateChartProps {

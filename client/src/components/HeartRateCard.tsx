@@ -1,3 +1,4 @@
+import React from 'react'
 import { Heart, Play, Pause } from 'lucide-react'
 
 interface HeartRateCardProps {

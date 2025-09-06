@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import React, { useState, useEffect } from 'react'
 import { Link } from 'wouter'
 import { Heart, Activity, TrendingUp, Settings, Bell, User, Plus } from 'lucide-react'
 import { HeartRateChart } from '../components/HeartRateChart'

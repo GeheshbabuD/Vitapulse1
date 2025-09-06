@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import React, { useState } from 'react'
 import { User, Edit3, Heart, Activity, TrendingUp, Calendar } from 'lucide-react'
 import { Navigation } from '../components/Navigation'
 

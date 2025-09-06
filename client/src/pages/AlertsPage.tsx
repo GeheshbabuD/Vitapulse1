@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import React, { useState } from 'react'
 import { Bell, Plus, Settings, AlertTriangle, Heart, TrendingUp } from 'lucide-react'
 import { Navigation } from '../components/Navigation'
 

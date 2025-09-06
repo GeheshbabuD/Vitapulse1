@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import React, { useState } from 'react'
 import { ChevronRight, Bell, Shield, Smartphone, Heart, Users, Info } from 'lucide-react'
 import { Navigation } from '../components/Navigation'
 

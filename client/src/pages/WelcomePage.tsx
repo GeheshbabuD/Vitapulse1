@@ -1,3 +1,4 @@
+import React from 'react'
 import { Link } from 'wouter'
 import { Heart, Activity, Shield, BarChart3 } from 'lucide-react'
 
